@@ -1,0 +1,32 @@
+[
+  {
+    "rule_id": "VCR-13.1",
+    "dispute_type": "item_not_received",
+    "text": "For an Item Not Received dispute, the merchant (via the acquirer) must provide valid proof of delivery to the cardholder's confirmed billing or shipping address, including a tracking number and delivery confirmation timestamped before the dispute filing date. Delivery to an address other than the one provided by the cardholder does not satisfy this requirement."
+  },
+  {
+    "rule_id": "VCR-13.2",
+    "dispute_type": "not_as_described",
+    "text": "For a Not As Described dispute, the merchant must demonstrate that the goods or services delivered matched the description provided at the time of sale. The cardholder must have attempted to resolve the issue directly with the merchant before filing, unless the merchant is unresponsive for more than 15 calendar days."
+  },
+  {
+    "rule_id": "VCR-10.4",
+    "dispute_type": "fraud",
+    "text": "For a Fraud dispute, the issuer must confirm the cardholder did not authorize or participate in the transaction. The merchant must provide evidence of cardholder authentication (e.g., 3-D Secure, CVV match, AVS match) at the time of the transaction to shift liability away from the merchant."
+  },
+  {
+    "rule_id": "VCR-12.5",
+    "dispute_type": "duplicate_charge",
+    "text": "For a Duplicate Processing dispute, the merchant must show that two or more transactions with matching amount, date, and merchant identifiers represent legitimately separate purchases, or issue a credit for the duplicate charge within 15 calendar days of notification."
+  },
+  {
+    "rule_id": "VCR-11.3",
+    "dispute_type": "credit_not_processed",
+    "text": "For a Credit Not Processed dispute, the merchant must provide proof that a promised refund or credit was issued to the original payment method within the timeframe stated in their return policy, not exceeding 30 calendar days from the return confirmation."
+  },
+  {
+    "rule_id": "VCR-13.1-EVIDENCE",
+    "dispute_type": "item_not_received",
+    "text": "Acceptable evidence for proof of delivery under Item Not Received disputes includes: signed delivery confirmation, carrier tracking data showing 'delivered' status at the correct address, or photographic proof of delivery at the correct address. Estimated delivery windows alone are not sufficient evidence."
+  }
+]

@@ -1,0 +1,49 @@
+[
+  {
+    "case_id": "CASE-1001",
+    "cardholder_id": "CH-88213",
+    "merchant_id": "MER-4471",
+    "transaction_amount": 45.99,
+    "dispute_reason_raw": "I ordered a pair of headphones on March 1st and they never arrived. I want my money back.",
+    "evidence": [
+      {
+        "doc_id": "EVID-1",
+        "doc_type": "shipping_label",
+        "raw_text": "Carrier: FastShip. Tracking #: FS102938. Status: Delivered. Delivery Address: 42 Oak Lane, Apt 3B, Springfield. Delivery Timestamp: 2026-03-04 14:12."
+      },
+      {
+        "doc_id": "EVID-2",
+        "doc_type": "customer_profile",
+        "raw_text": "Cardholder billing/shipping address on file: 42 Oak Lane, Apt 5B, Springfield."
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-1002",
+    "cardholder_id": "CH-77410",
+    "merchant_id": "MER-9012",
+    "transaction_amount": 8250.00,
+    "dispute_reason_raw": "I never authorized this transaction. I don't recognize this merchant or charge at all.",
+    "evidence": [
+      {
+        "doc_id": "EVID-3",
+        "doc_type": "authentication_log",
+        "raw_text": "3-D Secure authentication: NOT COMPLETED. CVV match: FAIL. AVS match: FAIL. Transaction flagged by risk engine at time of sale."
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-1003",
+    "cardholder_id": "CH-55009",
+    "merchant_id": "MER-2288",
+    "transaction_amount": 19.99,
+    "dispute_reason_raw": "I was charged twice for the same coffee subscription this month.",
+    "evidence": [
+      {
+        "doc_id": "EVID-4",
+        "doc_type": "transaction_log",
+        "raw_text": "Transaction A: $19.99, 2026-04-01, Merchant MER-2288, Order #A991. Transaction B: $19.99, 2026-04-01, Merchant MER-2288, Order #A991. Identical order IDs on both charges."
+      }
+    ]
+  }
+]
